@@ -338,64 +338,158 @@
     line-height: 1.85;
 }
 
-
 /* =====================================================
    DIRECTION CARD
 ===================================================== */
 
 .about-direction-card {
 
-    padding: 30px;
+    position: relative;
 
-    background: #f4f1eb;
+    padding: 32px;
 
-    border:
-        1px solid
-        rgba(
-            0,
-            0,
-            0,
-            .08
-        );
+    min-height: 230px;
+
+    background: #202020;
+
+    color: #f2f2f2;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    overflow: hidden;
+
+    perspective: 1000px;
 
     box-shadow:
-        0 18px 45px
-        rgba(
-            0,
-            0,
-            0,
-            .07
-        );
+        0 20px 50px
+        rgba(0, 0, 0, .16);
 
     transition:
-        transform .45s
-        cubic-bezier(
-            .16,
-            1,
-            .3,
-            1
-        ),
-        box-shadow .45s ease;
+        transform .5s
+        cubic-bezier(.16, 1, .3, 1),
+
+        box-shadow .5s ease,
+
+        border-color .4s ease;
 }
 
+
+/* =====================================================
+   CARD LIGHT SWEEP
+===================================================== */
+
+.about-direction-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, .06),
+            transparent
+        );
+
+    transform: skewX(-18deg);
+
+    transition:
+        left .8s
+        cubic-bezier(.16, 1, .3, 1);
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   ACCENT GLOW
+===================================================== */
+
+.about-direction-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -90px;
+    bottom: -90px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(166, 124, 89, .12);
+
+    filter: blur(35px);
+
+    opacity: .5;
+
+    transition:
+        transform .6s ease,
+        opacity .6s ease;
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   CARD HOVER
+===================================================== */
 
 .about-direction-card:hover {
 
     transform:
-        translateY(-6px);
+        translateY(-10px)
+        rotateX(2deg)
+        rotateY(-2deg);
+
+    border-color:
+        rgba(166, 124, 89, .45);
 
     box-shadow:
-        0 25px 60px
-        rgba(
-            0,
-            0,
-            0,
-            .11
-        );
+        0 30px 70px
+        rgba(0, 0, 0, .28),
+
+        0 0 35px
+        rgba(166, 124, 89, .08);
 }
 
 
+.about-direction-card:hover::before {
+
+    left: 140%;
+
+}
+
+
+.about-direction-card:hover::after {
+
+    transform:
+        scale(1.5);
+
+    opacity: 1;
+
+}
+
+
+/* =====================================================
+   CARD CONTENT
+===================================================== */
+
 .direction-main {
+
+    position: relative;
+
+    z-index: 2;
 
     display: flex;
 
@@ -413,34 +507,67 @@
 
     line-height: 1;
 
-    color: #333;
+    color: #f2f2f2;
 }
 
+
+/* =====================================================
+   ARROW
+===================================================== */
 
 .direction-arrow {
 
-    color: #b5afa6;
+    color: #777;
 
-    font-family:
-        sans-serif;
+    font-family: sans-serif;
 
     font-size: 15px;
+
+    transition:
+        color .3s ease,
+        transform .4s
+        cubic-bezier(.16, 1, .3, 1);
 }
 
+
+.about-direction-card:hover
+.direction-arrow {
+
+    color: #a67c59;
+
+    transform:
+        translateX(4px);
+
+}
+
+
+/* =====================================================
+   CURRENT DIRECTION
+===================================================== */
 
 .direction-current {
 
-    color: #9a7353;
+    color: #a67c59;
+
+    transition:
+        color .3s ease;
 }
 
+
+/* =====================================================
+   AI
+===================================================== */
 
 .direction-ai {
 
     position: relative;
 
-    color: #222;
+    color: #f2f2f2;
+
 }
 
+
+/* Animated underline */
 
 .direction-ai::after {
 
@@ -450,21 +577,24 @@
 
     left: 0;
 
-    bottom: -5px;
+    bottom: -7px;
 
     width: 100%;
 
-    height: 1px;
+    height: 2px;
 
-    background: #a67c59;
+    background:
+        #a67c59;
 
     transform:
-        scaleX(.4);
+        scaleX(.15);
 
     transform-origin: left;
 
     transition:
-        transform .4s ease;
+        transform .5s
+        cubic-bezier(.16, 1, .3, 1);
+
 }
 
 
@@ -473,29 +603,57 @@
 
     transform:
         scaleX(1);
+
 }
 
 
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
 .about-direction-card p {
+
+    position: relative;
+
+    z-index: 2;
 
     margin:
         30px 0;
 
     max-width: 300px;
 
-    color: #777;
+    color: #999;
 
     font-size: 12px;
 
     line-height: 1.7;
+
+    transition:
+        color .35s ease;
 }
 
 
+.about-direction-card:hover p {
+
+    color: #bcbcbc;
+
+}
+
+
+/* =====================================================
+   PROGRESS
+===================================================== */
+
 .direction-progress {
+
+    position: relative;
+
+    z-index: 2;
 
     display: flex;
 
     gap: 6px;
+
 }
 
 
@@ -505,13 +663,58 @@
 
     height: 2px;
 
-    background: #c5c0b8;
+    background: #3b3b3b;
+
+    transform-origin: left;
+
+    transition:
+        transform .45s
+        cubic-bezier(.16, 1, .3, 1),
+
+        background .3s ease;
 }
 
 
 .direction-progress span:first-child {
 
-    background: #a67c59;
+    background:
+        #a67c59;
+
+}
+
+
+/* Animate progress bars */
+
+.about-direction-card:hover
+.direction-progress span:nth-child(1) {
+
+    transform:
+        scaleX(1.25);
+
+}
+
+
+.about-direction-card:hover
+.direction-progress span:nth-child(2) {
+
+    transform:
+        scaleX(1.1);
+
+    transition-delay:
+        .08s;
+
+}
+
+
+.about-direction-card:hover
+.direction-progress span:nth-child(3) {
+
+    transform:
+        scaleX(.95);
+
+    transition-delay:
+        .16s;
+
 }
 
 
@@ -999,4 +1202,23 @@
         gap: 10px;
     }
 
+}
+/* =====================================================
+   REVEAL DELAYS
+===================================================== */
+
+.about .reveal:nth-child(1) {
+    transition-delay: .05s;
+}
+
+.about .reveal:nth-child(2) {
+    transition-delay: .12s;
+}
+
+.about .reveal:nth-child(3) {
+    transition-delay: .20s;
+}
+
+.about .reveal:nth-child(4) {
+    transition-delay: .28s;
 }
