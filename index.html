@@ -168,10 +168,6 @@
 				</a>
 			</section>
 
-			<!-- ==========================================
-             TEMPORARY SECTIONS
-             We'll build these properly later.
-        =========================================== -->
 
 			<!-- =====================================================
      ABOUT SECTION
@@ -241,8 +237,7 @@
 								My foundation is frontend development, but I’m curious about
 								everything around it — from <strong>backend systems and testing to
 								,AI-assisted development</strong>. Building my foundation in software,
-								technology and problem-solving. CURRENTLY EXPLORING Backend and
-								AI And wherever the next challenge takes me.
+								technology and problem-solving.
 							</p>
 						</div>
 
@@ -281,9 +276,7 @@
 						<div class="statement-mark">“</div>
 
 						<p>
-							Give me a problem, a new tool or a new role — I’ll learn what it
-							takes to solve it. Learning to build with AI, not just learn about
-							it
+							Give me a problem, a new tool or a new challenge — I’ll learn what it takes to solve it, and how AI can help me build it better.
 						</p>
 					</div>
 
@@ -409,7 +402,44 @@
 				<p>CONTACT — Coming next</p>
 			</section>
 		</main>
+		<svg
+    width="0"
+    height="0"
+    style="position:absolute"
+>
 
+    <defs>
+
+        <filter id="gooey">
+
+            <feGaussianBlur
+                in="SourceGraphic"
+                stdDeviation="6"
+                result="blur"
+            />
+
+            <feColorMatrix
+                in="blur"
+                mode="matrix"
+                values="
+                    1 0 0 0 0
+                    0 1 0 0 0
+                    0 0 1 0 0
+                    0 0 0 20 -10
+                "
+                result="gooey"
+            />
+
+            <feBlend
+                in="SourceGraphic"
+                in2="gooey"
+            />
+
+        </filter>
+
+    </defs>
+
+</svg>
 		<!-- JavaScript -->
 		<script src="js/navigation.js"></script>
 		<script src="js/animations.js"></script>
