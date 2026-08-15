@@ -1,268 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+	<head>
+		<meta charset="UTF-8" />
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta
-        name="description"
-        content="Reebi — Web Developer building clean, responsive and interactive digital experiences."
-    >
+		<meta
+			name="description"
+			content="Reebi — Web Developer building clean, responsive and interactive digital experiences."
+		/>
 
-    <meta
-        name="author"
-        content="Reebi"
-    >
+		<meta name="author" content="Reebi" />
 
-    <title>Reebi | Web Developer</title>
+		<title>Reebi | Web Developer</title>
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<!-- Google Font -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
-        rel="stylesheet"
-    >
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+			rel="stylesheet"
+		/>
 
-    <!-- Bootstrap Icons -->
-    <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    >
+		<!-- Bootstrap Icons -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+		/>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
-</head>
+		<!-- CSS -->
+		<link rel="stylesheet" href="css/style.css" />
+		<link rel="stylesheet" href="css/about.css" />
+		<link rel="stylesheet" href="css/animations.css" />
+		<link rel="stylesheet" href="css/responsive.css" />
+	</head>
 
-<body>
-
-    <!-- ==========================================
+	<body>
+		<!-- ==========================================
          CUSTOM CURSOR
     =========================================== -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
+		<div class="cursor"></div>
+		<div class="cursor-follower"></div>
 
-
-    <!-- ==========================================
+		<!-- ==========================================
          NAVBAR
     =========================================== -->
-    <header class="navbar" id="navbar">
+		<header class="navbar" id="navbar">
+			<div class="container navbar-container">
+				<a href="#home" class="logo"> R<span>.</span> </a>
 
-        <div class="container navbar-container">
+				<nav class="nav-menu" id="navMenu">
+					<a href="#home" class="nav-link active"> Home </a>
 
-            <a href="#home" class="logo">
-                R<span>.</span>
-            </a>
+					<a href="#about" class="nav-link"> About </a>
 
-            <nav class="nav-menu" id="navMenu">
+					<a href="#skills" class="nav-link"> Skills </a>
 
-                <a href="#home" class="nav-link active">
-                    Home
-                </a>
+					<a href="#projects" class="nav-link"> Work </a>
 
-                <a href="#about" class="nav-link">
-                    About
-                </a>
+					<a href="#experience" class="nav-link"> Experience </a>
 
-                <a href="#skills" class="nav-link">
-                    Skills
-                </a>
+					<a href="#contact" class="nav-link"> Contact </a>
+				</nav>
 
-                <a href="#projects" class="nav-link">
-                    Work
-                </a>
+				<a href="#contact" class="nav-contact">
+					Let's Talk
+					<i class="bi bi-arrow-up-right"></i>
+				</a>
 
-                <a href="#experience" class="nav-link">
-                    Experience
-                </a>
+				<button
+					class="menu-toggle"
+					id="menuToggle"
+					aria-label="Open navigation menu"
+				>
+					<i class="bi bi-list"></i>
+				</button>
+			</div>
+		</header>
 
-                <a href="#contact" class="nav-link">
-                    Contact
-                </a>
-
-            </nav>
-
-            <a href="#contact" class="nav-contact">
-                Let's Talk
-                <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                aria-label="Open navigation menu"
-            >
-                <i class="bi bi-list"></i>
-            </button>
-
-        </div>
-
-    </header>
-
-
-    <!-- ==========================================
+		<!-- ==========================================
          HERO
     =========================================== -->
-    <main>
+		<main>
+			<section class="hero" id="home">
+				<!-- Background Image -->
+				<div class="hero-background">
+					<img
+						src="assets/images/areebaHeroSection.png"
+						alt="Reebi — Web Developer"
+						class="hero-image"
+					/>
 
-        <section class="hero" id="home">
+					<div class="hero-overlay"></div>
 
-            <!-- Background Image -->
-            <div class="hero-background">
+					<div class="hero-gradient"></div>
+				</div>
 
-                <img
-                    src="assets/images/areebaHeroSection.png"
-                    alt="Reebi — Web Developer"
-                    class="hero-image"
-                >
+				<!-- Hero Content -->
+				<div class="container hero-container">
+					<div class="hero-content">
+						<p class="hero-eyebrow reveal">HELLO, I'M</p>
 
-                <div class="hero-overlay"></div>
+						<h1 class="hero-title reveal">Areeba <span>Noor.</span></h1>
 
-                <div class="hero-gradient"></div>
+						<div class="hero-role reveal">
+							<span class="line"></span>
 
-            </div>
+							<span> WEB DEVELOPER </span>
+						</div>
 
+						<p class="hero-description reveal">
+							I build clean, responsive and interactive digital experiences
+							while continuously exploring backend development, Python and AI.
+						</p>
 
-            <!-- Hero Content -->
-            <div class="container hero-container">
+						<div class="hero-actions reveal">
+							<a href="#projects" class="btn btn-primary magnetic">
+								Explore My Work
+								<i class="bi bi-arrow-down-right"></i>
+							</a>
 
-                <div class="hero-content">
+							<a
+								href="assets/resume/reebi-cv.pdf"
+								class="btn btn-outline magnetic"
+								target="_blank"
+							>
+								View Resume
+								<i class="bi bi-arrow-up-right"></i>
+							</a>
+						</div>
+					</div>
 
-                    <p class="hero-eyebrow reveal">
-                        HELLO, I'M
-                    </p>
+					<!-- Social Links -->
+					<div class="hero-socials reveal">
+						<a
+							href="https://github.com/Areeba-noor-ui"
+							aria-label="GitHub"
+							class="social-link"
+						>
+							<i class="bi bi-github"></i>
+						</a>
 
-                    <h1 class="hero-title reveal">
-                        Areeba <span>Noor.</span>
-                    </h1>
+						<a
+							href="https://www.linkedin.com/in/areeba-noor-713230352/"
+							aria-label="LinkedIn"
+							class="social-link"
+						>
+							<i class="bi bi-linkedin"></i>
+						</a>
 
-                    <div class="hero-role reveal">
+						<a
+							href="mailto:areebanoor5687@gmail.com"
+							aria-label="Email"
+							class="social-link"
+						>
+							<i class="bi bi-envelope"></i>
+						</a>
+					</div>
+				</div>
 
-                        <span class="line"></span>
+				<!-- Scroll indicator -->
+				<a href="#about" class="scroll-indicator">
+					<span>SCROLL TO EXPLORE</span>
 
-                        <span>
-                            WEB DEVELOPER
-                        </span>
+					<i class="bi bi-arrow-down"></i>
+				</a>
+			</section>
 
-                    </div>
-
-                    <p class="hero-description reveal">
-                        I build clean, responsive and interactive
-                        digital experiences while continuously
-                        exploring backend development, Python and AI.
-                    </p>
-
-
-                    <div class="hero-actions reveal">
-
-                        <a
-                            href="#projects"
-                            class="btn btn-primary magnetic"
-                        >
-                            Explore My Work
-                            <i class="bi bi-arrow-down-right"></i>
-                        </a>
-
-                        <a
-                            href="assets/resume/reebi-cv.pdf"
-                            class="btn btn-outline magnetic"
-                            target="_blank"
-                        >
-                            View Resume
-                            <i class="bi bi-arrow-up-right"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Social Links -->
-                <div class="hero-socials reveal">
-
-                    <a
-                        href="https://github.com/Areeba-noor-ui"
-                        aria-label="GitHub"
-                        class="social-link"
-                    >
-                        <i class="bi bi-github"></i>
-                    </a>
-
-                    <a
-                        href="https://www.linkedin.com/in/areeba-noor-713230352/"
-                        aria-label="LinkedIn"
-                        class="social-link"
-                    >
-                        <i class="bi bi-linkedin"></i>
-                    </a>
-
-                    <a
-                        href="mailto:areebanoor5687@gmail.com"
-                        aria-label="Email"
-                        class="social-link"
-                    >
-                        <i class="bi bi-envelope"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- Scroll indicator -->
-            <a
-                href="#about"
-                class="scroll-indicator"
-            >
-
-                <span>SCROLL TO EXPLORE</span>
-
-                <i class="bi bi-arrow-down"></i>
-
-            </a>
-
-        </section>
-
-
-        <!-- ==========================================
+			<!-- ==========================================
              TEMPORARY SECTIONS
              We'll build these properly later.
         =========================================== -->
 
-        <section class="temporary-section" id="about">
-            <p>ABOUT — Coming next</p>
-        </section>
+			<!-- =====================================================
+     ABOUT SECTION
+===================================================== -->
 
-        <section class="temporary-section" id="skills">
-            <p>SKILLS — Coming next</p>
-        </section>
+			<section class="about reveal" id="about">
+				<div class="about-container">
+					<!-- ==============================================
+             SECTION HEADER
+        =============================================== -->
 
-        <section class="temporary-section" id="projects">
-            <p>PROJECTS — Coming next</p>
-        </section>
+					<div class="about-header reveal">
+						<div class="about-label">
+							<span class="about-number"> 01 </span>
 
-        <section class="temporary-section" id="experience">
-            <p>EXPERIENCE — Coming next</p>
-        </section>
+							<span class="about-line"></span>
 
-        <section class="temporary-section" id="contact">
-            <p>CONTACT — Coming next</p>
-        </section>
+							<span> ABOUT ME </span>
+						</div>
 
-    </main>
+						<p class="about-intro-label">A developer in motion.</p>
+					</div>
 
+					<!-- ==============================================
+             MAIN INTRO
+        =============================================== -->
 
-    <!-- JavaScript -->
-    <script src="js/navigation.js"></script>
-    <script src="js/animations.js"></script>
-    <script src="js/main.js"></script>
+					<div class="about-title-wrap">
+						<h2 class="about-title reveal">
+							I BUILD FOR THE
 
-</body>
+							<span class="about-title-word">
+								<span class="flip-word"> WEB </span>
+							</span>
+
+							<br />
+
+							<span class="about-muted"> AND EXPLORE </span>
+
+							<span class="about-title-word">
+								<span class="flip-word"> WHAT'S NEXT. </span>
+							</span>
+						</h2>
+
+						<div class="about-title-note reveal">
+							<span class="note-dot"></span>
+
+							<span> Currently expanding into software & AI </span>
+						</div>
+					</div>
+
+					<!-- ==============================================
+             STORY
+        =============================================== -->
+
+					<div class="about-story">
+						<!-- Main story -->
+
+						<div class="about-story-main reveal">
+							<span class="story-label"> WHO I AM </span>
+
+							<p class="story-lead">
+								I BUILD WEB EXPERIENCES WITH CODE, CREATIVITY & AI.
+							</p>
+
+							<p class="story-text">
+								My foundation is frontend development, but I’m curious about
+								everything around it — from <strong>backend systems and testing to
+								,AI-assisted development</strong>. Building my foundation in software,
+								technology and problem-solving. CURRENTLY EXPLORING Backend and
+								AI And wherever the next challenge takes me.
+							</p>
+						</div>
+
+						<!-- Direction card -->
+
+						<div class="about-direction-card reveal">
+							<div class="card-label">CURRENT DIRECTION</div>
+
+							<div class="direction-main">
+								<span class="direction-current"> WEB </span>
+
+								<span class="direction-arrow"> → </span>
+
+								<span> SOFTWARE </span>
+
+								<span class="direction-arrow"> → </span>
+
+								<span class="direction-ai"> AI </span>
+							</div>
+
+							<p>Growing from interfaces into intelligent systems.</p>
+
+							<div class="direction-progress">
+								<span></span>
+								<span></span>
+								<span></span>
+							</div>
+						</div>
+					</div>
+
+					<!-- ==============================================
+             STATEMENT
+        =============================================== -->
+
+					<div class="about-statement reveal">
+						<div class="statement-mark">“</div>
+
+						<p>
+							Give me a problem, a new tool or a new role — I’ll learn what it
+							takes to solve it. Learning to build with AI, not just learn about
+							it
+						</p>
+					</div>
+
+					<!-- ==============================================
+             EDUCATION + EXPLORING
+        =============================================== -->
+
+					<div class="about-info">
+						<!-- Education -->
+
+						<div class="about-info-item reveal">
+							<span class="info-label"> EDUCATION </span>
+
+							<div class="info-content">
+								<h3>BS Information Technology</h3>
+
+								<p>
+									Building my foundation in software, computing and information
+									technology.
+								</p>
+							</div>
+
+							<span class="info-index"> 01 </span>
+						</div>
+
+						<!-- Exploring -->
+
+						<div class="about-info-item reveal">
+							<span class="info-label"> EXPLORING </span>
+
+							<div class="info-content">
+								<h3>Python · Backend · AI</h3>
+
+								<p>
+									Learning how applications work beyond the interface and
+									exploring intelligent technologies.
+								</p>
+							</div>
+
+							<span class="info-index"> 02 </span>
+						</div>
+					</div>
+
+					<!-- ==============================================
+             TECHNOLOGY MARQUEE
+        =============================================== -->
+
+					<div class="about-marquee">
+						<div class="marquee-track">
+							<span>HTML</span>
+							<i>✦</i>
+
+							<span>CSS</span>
+							<i>✦</i>
+
+							<span>JAVASCRIPT</span>
+							<i>✦</i>
+
+							<span>FIREBASE</span>
+							<i>✦</i>
+
+							<span>PHP</span>
+							<i>✦</i>
+
+							<span>PYTHON</span>
+							<i>✦</i>
+
+							<span>AI</span>
+							<i>✦</i>
+
+							<!-- duplicate -->
+
+							<span>HTML</span>
+							<i>✦</i>
+
+							<span>CSS</span>
+							<i>✦</i>
+
+							<span>JAVASCRIPT</span>
+							<i>✦</i>
+
+							<span>FIREBASE</span>
+							<i>✦</i>
+
+							<span>PHP</span>
+							<i>✦</i>
+
+							<span>PYTHON</span>
+							<i>✦</i>
+
+							<span>AI</span>
+							<i>✦</i>
+						</div>
+					</div>
+
+					<!-- ==============================================
+             END
+        =============================================== -->
+
+					<div class="about-end reveal">
+						<span> STILL LEARNING. </span>
+
+						<span> STILL BUILDING. </span>
+
+						<span> STILL CURIOUS. </span>
+					</div>
+				</div>
+			</section>
+
+			<section class="temporary-section" id="skills">
+				<p>SKILLS — Coming next</p>
+			</section>
+
+			<section class="temporary-section" id="projects">
+				<p>PROJECTS — Coming next</p>
+			</section>
+
+			<section class="temporary-section" id="experience">
+				<p>EXPERIENCE — Coming next</p>
+			</section>
+
+			<section class="temporary-section" id="contact">
+				<p>CONTACT — Coming next</p>
+			</section>
+		</main>
+
+		<!-- JavaScript -->
+		<script src="js/navigation.js"></script>
+		<script src="js/animations.js"></script>
+		<script src="js/main.js"></script>
+	</body>
 </html>
