@@ -1,5 +1,5 @@
 /* =========================================================
-   SCROLL REVEAL
+   SCROLL REVEAL — BOTH DIRECTIONS
 ========================================================= */
 
 const revealElements =
@@ -9,17 +9,19 @@ const revealElements =
 const revealObserver =
     new IntersectionObserver(
 
-        (entries, observer) => {
+        (entries) => {
 
             entries.forEach(entry => {
 
-                if (!entry.isIntersecting) {
-                    return;
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                } else {
+
+                    entry.target.classList.remove("visible");
+
                 }
-
-                entry.target.classList.add("visible");
-
-                observer.unobserve(entry.target);
 
             });
 
@@ -37,7 +39,6 @@ revealElements.forEach(element => {
     revealObserver.observe(element);
 
 });
-
 /* =====================================================
    ABOUT — INTERACTIVE WORD
 ===================================================== */
