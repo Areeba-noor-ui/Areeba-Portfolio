@@ -201,7 +201,7 @@
 
 	color: #777;
 
-	font-size: 9px;
+	font-size: 12px;
 
 	letter-spacing: 0.18em;
 }
@@ -209,23 +209,22 @@
 .orbit-heading small {
 	color: #555;
 
-	font-size: 8px;
+	font-size: 10px;
 }
 
 /* =====================================================
    ORBIT
 ===================================================== */
-
 .skills-orbit {
-	position: relative;
+    position: relative;
 
-	width: min(760px, 90vw);
+    /* Smaller orbit */
+    width: min(580px, 78vw);
+    height: min(580px, 78vw);
 
-	aspect-ratio: 1;
+    margin: auto;
 
-	margin: auto;
-
-	user-select: none;
+    user-select: none;
 }
 
 /* =====================================================
@@ -249,21 +248,18 @@
 }
 
 .orbit-ring-1 {
-	width: 38%;
-
-	height: 38%;
+    width: 36%;
+    height: 36%;
 }
 
 .orbit-ring-2 {
-	width: 64%;
-
-	height: 64%;
+    width: 62%;
+    height: 62%;
 }
 
 .orbit-ring-3 {
-	width: 90%;
-
-	height: 90%;
+    width: 88%;
+    height: 88%;
 }
 
 .skills-orbit:hover .orbit-ring {
@@ -378,9 +374,9 @@
 .orbit-satellite {
 	position: absolute;
 
-	width: 48px;
+	width: 44px;
 
-	height: 48px;
+	height: 44px;
 
 	display: grid;
 
