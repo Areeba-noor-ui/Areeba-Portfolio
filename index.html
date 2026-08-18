@@ -24,9 +24,9 @@
 		/>
 
 		<link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-/>
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+		/>
 
 		<!-- Bootstrap Icons -->
 		<link
@@ -37,7 +37,8 @@
 		<!-- CSS -->
 		<link rel="stylesheet" href="css/style.css" />
 		<link rel="stylesheet" href="css/about.css" />
-		<link rel="stylesheet" href="css/skills.css">
+		<link rel="stylesheet" href="css/skills.css" />
+		<link rel="stylesheet" href="css/work.css" />
 		<link rel="stylesheet" href="css/animations.css" />
 		<link rel="stylesheet" href="css/responsive.css" />
 	</head>
@@ -63,7 +64,7 @@
 
 					<a href="#skills" class="nav-link"> Skills </a>
 
-					<a href="#projects" class="nav-link"> Work </a>
+					<a href="#work" class="nav-link"> Work </a>
 
 					<a href="#experience" class="nav-link"> Experience </a>
 
@@ -122,7 +123,7 @@
 						</p>
 
 						<div class="hero-actions reveal">
-							<a href="#projects" class="btn btn-primary magnetic">
+							<a href="#work" class="btn btn-primary magnetic">
 								Explore My Work
 								<i class="bi bi-arrow-down-right"></i>
 							</a>
@@ -173,7 +174,6 @@
 					<i class="bi bi-arrow-down"></i>
 				</a>
 			</section>
-
 
 			<!-- =====================================================
      ABOUT SECTION
@@ -241,9 +241,12 @@
 
 							<p class="story-text">
 								My foundation is frontend development, but I’m curious about
-								everything around it — from <strong>backend systems and testing to
-								,AI-assisted development</strong>. Building my foundation in software,
-								technology and problem-solving.
+								everything around it — from
+								<strong
+									>backend systems and testing to ,AI-assisted
+									development</strong
+								>. Building my foundation in software, technology and
+								problem-solving.
 							</p>
 						</div>
 
@@ -282,7 +285,8 @@
 						<div class="statement-mark">“</div>
 
 						<p>
-							Give me a problem, a new tool or a new challenge — I’ll learn what it takes to solve it, and how AI can help me build it better.
+							Give me a problem, a new tool or a new challenge — I’ll learn what
+							it takes to solve it, and how AI can help me build it better.
 						</p>
 					</div>
 
@@ -395,553 +399,537 @@
 			<!-- =========================================================
      SKILLS
 ========================================================= -->
-<!-- =====================================================
+			<!-- =====================================================
      SKILLS
 ===================================================== -->
 
-<section class="skills-section" id="skills">
-
-    <div class="skills-container">
-
-        <!-- =================================================
+			<section class="skills-section" id="skills">
+				<div class="skills-container">
+					<!-- =================================================
              HEADER
         ================================================== -->
 
-        <div class="skills-header skills-reveal">
+					<div class="skills-header skills-reveal">
+						<div class="skills-label">
+							<span class="skills-number">03</span>
 
-            <div class="skills-label">
+							<span class="skills-line"></span>
 
-                <span class="skills-number">03</span>
+							<span>SKILLS</span>
+						</div>
 
-                <span class="skills-line"></span>
+						<span class="skills-header-note"> TOOLS · TECHNOLOGIES · AI </span>
+					</div>
 
-                <span>SKILLS</span>
-
-            </div>
-
-            <span class="skills-header-note">
-                TOOLS · TECHNOLOGIES · AI
-            </span>
-
-        </div>
-
-
-        <!-- =================================================
+					<!-- =================================================
              INTRO
         ================================================== -->
 
-        <div class="skills-intro skills-reveal">
+					<div class="skills-intro skills-reveal">
+						<span class="skills-kicker"> THE THINGS I BUILD WITH </span>
 
-            <span class="skills-kicker">
-                THE THINGS I BUILD WITH
-            </span>
+						<h2>
+							A toolkit that keeps
+							<span>evolving.</span>
+						</h2>
+					</div>
 
-            <h2>
-                A toolkit that keeps
-                <span>evolving.</span>
-            </h2>
-
-        </div>
-
-
-        <!-- =================================================
+					<!-- =================================================
              ORBIT AREA
         ================================================== -->
 
-        <div class="skills-orbit-section skills-reveal">
+					<div class="skills-orbit-section skills-reveal">
+						<div class="orbit-heading">
+							<span>MY TECHNOLOGY ORBIT</span>
 
-            <div class="orbit-heading">
+							<small> HOVER A SATELLITE TO EXPLORE </small>
+						</div>
 
-                <span>MY TECHNOLOGY ORBIT</span>
+						<div class="skills-orbit" id="skillsOrbit">
+							<!-- Orbit rings -->
 
-                <small>
-                    HOVER A SATELLITE TO EXPLORE
-                </small>
+							<div class="orbit-ring orbit-ring-1"></div>
 
-            </div>
+							<div class="orbit-ring orbit-ring-2"></div>
 
+							<div class="orbit-ring orbit-ring-3"></div>
 
-            <div
-                class="skills-orbit"
-                id="skillsOrbit"
-            >
+							<!-- Central core -->
 
-                <!-- Orbit rings -->
+							<div class="orbit-core">
+								<div class="core-pulse"></div>
 
-                <div class="orbit-ring orbit-ring-1"></div>
+								<span>MY</span>
 
-                <div class="orbit-ring orbit-ring-2"></div>
+								<strong>STACK</strong>
 
-                <div class="orbit-ring orbit-ring-3"></div>
+								<small>IS EVOLVING</small>
+							</div>
 
+							<!-- Satellites are generated by JS -->
 
-                <!-- Central core -->
+							<div class="orbit-satellites" id="orbitSatellites"></div>
 
-                <div class="orbit-core">
+							<!-- Orbit status -->
 
-                    <div class="core-pulse"></div>
+							<div class="orbit-status">
+								<span class="status-dot"></span>
 
-                    <span>MY</span>
+								<span id="orbitStatus"> EXPLORING </span>
+							</div>
+						</div>
+					</div>
 
-                    <strong>STACK</strong>
-
-                    <small>IS EVOLVING</small>
-
-                </div>
-
-
-                <!-- Satellites are generated by JS -->
-
-                <div
-                    class="orbit-satellites"
-                    id="orbitSatellites"
-                ></div>
-
-
-                <!-- Orbit status -->
-
-                <div class="orbit-status">
-
-                    <span class="status-dot"></span>
-
-                    <span id="orbitStatus">
-                        EXPLORING
-                    </span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- =================================================
+					<!-- =================================================
              SKILL CATEGORIES
         ================================================== -->
 
-        <div class="skills-grid">
-
-
-            <!-- FRONTEND -->
-
-            <article class="skill-panel skills-reveal">
-
-                <div class="skill-panel-top">
-
-                    <span class="skill-index">
-                        01
-                    </span>
-
-                    <span class="skill-panel-icon">
-                        <i class="fa-solid fa-display"></i>
-                    </span>
-
-                </div>
-
-                <span class="skill-panel-label">
-                    FRONTEND
-                </span>
-
-                <h3>
-                    Interfaces
-                </h3>
-
-                <p>
-                    Building responsive and interactive interfaces
-                    with attention to structure, usability and visual
-                    consistency.
-                </p>
-
-                <div class="skill-list">
-
-                    <span>
-                        <i class="fa-brands fa-html5"></i>
-                        HTML5
-                    </span>
-
-                    <span>
-                        <i class="fa-brands fa-css3-alt"></i>
-                        CSS3
-                    </span>
-
-                    <span>
-                        <i class="fa-brands fa-js"></i>
-                        JavaScript
-                    </span>
-
-                    <span>
-                        <i class="fa-brands fa-bootstrap"></i>
-                        Bootstrap
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-mobile-screen"></i>
-                        Responsive Design
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-pen-ruler"></i>
-                        UI / UX Implementation
-                    </span>
-
-                </div>
-
-            </article>
-
-
-            <!-- BACKEND -->
-
-            <article class="skill-panel skills-reveal">
-
-                <div class="skill-panel-top">
-
-                    <span class="skill-index">
-                        02
-                    </span>
-
-                    <span class="skill-panel-icon">
-                        <i class="fa-solid fa-server"></i>
-                    </span>
-
-                </div>
-
-                <span class="skill-panel-label">
-                    BACKEND & DATA
-                </span>
-
-                <h3>
-                    Systems
-                </h3>
-
-                <p>
-                    Working with server-side logic, databases,
-                    APIs and application architecture.
-                </p>
-
-                <div class="skill-list">
-
-                    <span>
-                        <i class="fa-brands fa-php"></i>
-                        PHP
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-database"></i>
-                        MySQL / SQL
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-code"></i>
-                        APIs
-                    </span>
-
-                    <span class="skill-learning">
-
-                        <i class="fa-solid fa-spinner"></i>
-
-                        CodeIgniter
-                        <small>Learning</small>
-
-                    </span>
-
-                </div>
-
-            </article>
-
-
-            <!-- PROGRAMMING -->
-
-            <article class="skill-panel skills-reveal">
-
-                <div class="skill-panel-top">
-
-                    <span class="skill-index">
-                        03
-                    </span>
-
-                    <span class="skill-panel-icon">
-                        <i class="fa-solid fa-terminal"></i>
-                    </span>
-
-                </div>
-
-                <span class="skill-panel-label">
-                    PROGRAMMING
-                </span>
-
-                <h3>
-                    Logic
-                </h3>
-
-                <p>
-                    Using programming fundamentals to solve problems,
-                    understand systems and build practical solutions.
-                </p>
-
-                <div class="skill-list">
-
-                    <span>
-                        <i class="fa-brands fa-python"></i>
-                        Python
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-code"></i>
-                        C++
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-bug"></i>
-                        Debugging
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-lightbulb"></i>
-                        Problem Solving
-                    </span>
-
-                </div>
-
-            </article>
-
-
-            <!-- TOOLS -->
-
-            <article class="skill-panel skills-reveal">
-
-                <div class="skill-panel-top">
-
-                    <span class="skill-index">
-                        04
-                    </span>
-
-                    <span class="skill-panel-icon">
-                        <i class="fa-solid fa-screwdriver-wrench"></i>
-                    </span>
-
-                </div>
-
-                <span class="skill-panel-label">
-                    TOOLS & DEVELOPMENT
-                </span>
-
-                <h3>
-                    Workflow
-                </h3>
-
-                <p>
-                    Using development tools to build, test, debug,
-                    manage and iterate on projects.
-                </p>
-
-                <div class="skill-list">
-
-                    <span>
-                        <i class="fa-brands fa-github"></i>
-                        GitHub
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-fire"></i>
-                        Firebase
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-code"></i>
-                        VS Code
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-server"></i>
-                        XAMPP
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-vial"></i>
-                        Testing
-                    </span>
-					<span>
-						vercel
-					</span>
-
-                    <span>
-                        <i class="fa-solid fa-bug"></i>
-                        Debugging
-                    </span>
-
-                </div>
-
-            </article>
-
-
-            <!-- AI -->
-
-            <article class="skill-panel skill-card-intelligence skills-reveal">
-
-                <div class="skill-panel-top">
-
-                    <span class="skill-index">
-                        05
-                    </span>
-
-                    <span class="skill-panel-icon">
-                        <i class="fa-solid fa-brain"></i>
-                    </span>
-
-                </div>
-
-                <span class="skill-panel-label">
-                    AI & EMERGING TECH
-                </span>
-
-                <h3>
-                    Intelligence
-                </h3>
-
-                <p>
-                    Exploring how generative AI, AI agents, RAG and
-                    AI-assisted development can become part of the
-                    development workflow.
-                </p>
-
-                <div class="skill-list">
-
-                    <span>
-                        <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        Generative AI
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-robot"></i>
-                        AI Agents
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-diagram-project"></i>
-                        RAG
-                    </span>
-
-                    <span>
-                        <i class="fa-solid fa-code-branch"></i>
-                        AI-assisted Development
-                    </span>
-
-                </div>
-
-            </article>
-
-
-        </div>
-
-        <!-- =================================================
+					<div class="skills-grid">
+						<!-- FRONTEND -->
+
+						<article class="skill-panel skills-reveal">
+							<div class="skill-panel-top">
+								<span class="skill-index"> 01 </span>
+
+								<span class="skill-panel-icon">
+									<i class="fa-solid fa-display"></i>
+								</span>
+							</div>
+
+							<span class="skill-panel-label"> FRONTEND </span>
+
+							<h3>Interfaces</h3>
+
+							<p>
+								Building responsive and interactive interfaces with attention to
+								structure, usability and visual consistency.
+							</p>
+
+							<div class="skill-list">
+								<span>
+									<i class="fa-brands fa-html5"></i>
+									HTML5
+								</span>
+
+								<span>
+									<i class="fa-brands fa-css3-alt"></i>
+									CSS3
+								</span>
+
+								<span>
+									<i class="fa-brands fa-js"></i>
+									JavaScript
+								</span>
+
+								<span>
+									<i class="fa-brands fa-bootstrap"></i>
+									Bootstrap
+								</span>
+
+								<span>
+									<i class="fa-solid fa-mobile-screen"></i>
+									Responsive Design
+								</span>
+
+								<span>
+									<i class="fa-solid fa-pen-ruler"></i>
+									UI / UX Implementation
+								</span>
+							</div>
+						</article>
+
+						<!-- BACKEND -->
+
+						<article class="skill-panel skills-reveal">
+							<div class="skill-panel-top">
+								<span class="skill-index"> 02 </span>
+
+								<span class="skill-panel-icon">
+									<i class="fa-solid fa-server"></i>
+								</span>
+							</div>
+
+							<span class="skill-panel-label"> BACKEND & DATA </span>
+
+							<h3>Systems</h3>
+
+							<p>
+								Working with server-side logic, databases, APIs and application
+								architecture.
+							</p>
+
+							<div class="skill-list">
+								<span>
+									<i class="fa-brands fa-php"></i>
+									PHP
+								</span>
+
+								<span>
+									<i class="fa-solid fa-database"></i>
+									MySQL / SQL
+								</span>
+
+								<span>
+									<i class="fa-solid fa-code"></i>
+									APIs
+								</span>
+
+								<span class="skill-learning">
+									<i class="fa-solid fa-spinner"></i>
+
+									CodeIgniter
+									<small>Learning</small>
+								</span>
+							</div>
+						</article>
+
+						<!-- PROGRAMMING -->
+
+						<article class="skill-panel skills-reveal">
+							<div class="skill-panel-top">
+								<span class="skill-index"> 03 </span>
+
+								<span class="skill-panel-icon">
+									<i class="fa-solid fa-terminal"></i>
+								</span>
+							</div>
+
+							<span class="skill-panel-label"> PROGRAMMING </span>
+
+							<h3>Logic</h3>
+
+							<p>
+								Using programming fundamentals to solve problems, understand
+								systems and build practical solutions.
+							</p>
+
+							<div class="skill-list">
+								<span>
+									<i class="fa-brands fa-python"></i>
+									Python
+								</span>
+
+								<span>
+									<i class="fa-solid fa-code"></i>
+									C++
+								</span>
+
+								<span>
+									<i class="fa-solid fa-bug"></i>
+									Debugging
+								</span>
+
+								<span>
+									<i class="fa-solid fa-lightbulb"></i>
+									Problem Solving
+								</span>
+							</div>
+						</article>
+
+						<!-- TOOLS -->
+
+						<article class="skill-panel skills-reveal">
+							<div class="skill-panel-top">
+								<span class="skill-index"> 04 </span>
+
+								<span class="skill-panel-icon">
+									<i class="fa-solid fa-screwdriver-wrench"></i>
+								</span>
+							</div>
+
+							<span class="skill-panel-label"> TOOLS & DEVELOPMENT </span>
+
+							<h3>Workflow</h3>
+
+							<p>
+								Using development tools to build, test, debug, manage and
+								iterate on projects.
+							</p>
+
+							<div class="skill-list">
+								<span>
+									<i class="fa-brands fa-github"></i>
+									GitHub
+								</span>
+
+								<span>
+									<i class="fa-solid fa-fire"></i>
+									Firebase
+								</span>
+
+								<span>
+									<i class="fa-solid fa-code"></i>
+									VS Code
+								</span>
+
+								<span>
+									<i class="fa-solid fa-server"></i>
+									XAMPP
+								</span>
+
+								<span>
+									<i class="fa-solid fa-vial"></i>
+									Testing
+								</span>
+								<span> vercel </span>
+
+								<span>
+									<i class="fa-solid fa-bug"></i>
+									Debugging
+								</span>
+							</div>
+						</article>
+
+						<!-- AI -->
+
+						<article class="skill-panel skill-card-intelligence skills-reveal">
+							<div class="skill-panel-top">
+								<span class="skill-index"> 05 </span>
+
+								<span class="skill-panel-icon">
+									<i class="fa-solid fa-brain"></i>
+								</span>
+							</div>
+
+							<span class="skill-panel-label"> AI & EMERGING TECH </span>
+
+							<h3>Intelligence</h3>
+
+							<p>
+								Exploring how generative AI, AI agents, RAG and AI-assisted
+								development can become part of the development workflow.
+							</p>
+
+							<div class="skill-list">
+								<span>
+									<i class="fa-solid fa-wand-magic-sparkles"></i>
+									Generative AI
+								</span>
+
+								<span>
+									<i class="fa-solid fa-robot"></i>
+									AI Agents
+								</span>
+
+								<span>
+									<i class="fa-solid fa-diagram-project"></i>
+									RAG
+								</span>
+
+								<span>
+									<i class="fa-solid fa-code-branch"></i>
+									AI-assisted Development
+								</span>
+							</div>
+						</article>
+					</div>
+
+					<!-- =================================================
              SOFT SKILLS
         ================================================== -->
 
-        <div class="professional-section skills-reveal">
+					<div class="professional-section skills-reveal">
+						<div class="professional-heading">
+							<span> BEYOND THE STACK </span>
 
-            <div class="professional-heading">
+							<h3>
+								How I approach
+								<em>the work.</em>
+							</h3>
+						</div>
 
-                <span>
-                    BEYOND THE STACK
-                </span>
+						<div class="professional-grid">
+							<div class="professional-item">
+								<span>01</span>
 
-                <h3>
-                    How I approach
-                    <em>the work.</em>
-                </h3>
+								<strong> Problem Solving </strong>
 
-            </div>
+								<p>
+									Breaking problems down and finding practical ways forward.
+								</p>
+							</div>
 
+							<div class="professional-item">
+								<span>02</span>
 
-            <div class="professional-grid">
+								<strong> Adaptability </strong>
 
-                <div class="professional-item">
+								<p>
+									Comfortable learning unfamiliar tools when the problem
+									requires them.
+								</p>
+							</div>
 
-                    <span>01</span>
+							<div class="professional-item">
+								<span>03</span>
 
-                    <strong>
-                        Problem Solving
-                    </strong>
+								<strong> Continuous Learning </strong>
 
-                    <p>
-                        Breaking problems down and finding practical
-                        ways forward.
-                    </p>
+								<p>
+									Exploring new technologies instead of staying limited to one
+									stack.
+								</p>
+							</div>
 
-                </div>
+							<div class="professional-item">
+								<span>04</span>
 
+								<strong> Attention to Detail </strong>
 
-                <div class="professional-item">
+								<p>
+									Caring about both how a system works and how it feels to use.
+								</p>
+							</div>
+						</div>
+					</div>
 
-                    <span>02</span>
+					<div class="skills-end skills-reveal">
+						<span> THE STACK KEEPS GROWING. </span>
 
-                    <strong>
-                        Adaptability
-                    </strong>
+						<span> THE GOAL — BUILD USEFUL THINGS. </span>
+					</div>
+				</div>
+			</section>
+			<!-- Replace your previous Work section with this. -->
+			<section
+				class="portfolio-work"
+				id="work"
+				aria-labelledby="portfolio-work-title"
+			>
+				<div class="portfolio-work__shell">
+					<header class="portfolio-work__header reveal">
+						<p><span>03</span> <i></i> SELECTED WORK</p>
+						<span>2026 / PROJECT ARCHIVE</span>
+					</header>
 
-                    <p>
-                        Comfortable learning unfamiliar tools when
-                        the problem requires them.
-                    </p>
+					<div class="portfolio-work__intro reveal">
+						<div>
+							<p class="portfolio-work__kicker">WHAT I BUILD</p>
+							<h2 id="portfolio-work-title">
+								Small collection.<br /><em>Big intent.</em>
+							</h2>
+						</div>
+						<p>
+							Selected projects where I turn real workflows into purposeful,
+							usable digital experiences.
+						</p>
+					</div>
 
-                </div>
+					<div class="portfolio-work__studio reveal">
+						<div
+							class="portfolio-work__rail"
+							role="tablist"
+							aria-label="Projects"
+						>
+							<button
+								class="pw-project is-active"
+								role="tab"
+								aria-selected="true"
+								aria-controls="pw-display"
+								data-project="restaurant"
+								type="button"
+							>
+								<b>01</b
+								><span><small>FEATURED SYSTEM</small>Restaurant Management</span
+								><i>↗</i>
+							</button>
+							<button
+								class="pw-project"
+								role="tab"
+								aria-selected="false"
+								aria-controls="pw-display"
+								data-project="chat"
+								type="button"
+							>
+								<b>02</b><span><small>REAL-TIME APP</small>Chat System</span
+								><i>↗</i>
+							</button>
+							<button
+								class="pw-project"
+								role="tab"
+								aria-selected="false"
+								aria-controls="pw-display"
+								data-project="portfolio"
+								type="button"
+							>
+								<b>03</b><span><small>PERSONAL WEB</small>My Portfolio</span
+								><i>↗</i>
+							</button>
+						</div>
 
+						<article
+							class="portfolio-work__display"
+							id="pw-display"
+							aria-live="polite"
+						>
+							<div class="pw-display__top">
+								<span class="pw-display__index">01 / 03</span
+								><span class="pw-display__type">FEATURED SYSTEM</span>
+							</div>
+							<div class="pw-display__content">
+								<div class="pw-display__copy">
+									<p class="pw-display__category">
+										WEB APPLICATION · MANAGEMENT SYSTEM
+									</p>
+									<h3>Restaurant<br />Management<br />System</h3>
+									<p class="pw-display__description">
+										A unified workspace that makes restaurant operations
+										simpler—from orders and tables to kitchen, inventory,
+										employees, and customers.
+									</p>
+									<ul class="pw-display__tags">
+										<li>HTML</li>
+										<li>CSS</li>
+										<li>JAVASCRIPT</li>
+										<li>BOOTSTRAP</li>
+									</ul>
+									<a
+										class="pw-display__link"
+										href="https://restaurant-management-system-gqf52ehm5-areeba-noor-uis-projects.vercel.app/"
+										target="_blank"
+										rel="noopener"
+										>OPEN LIVE PROJECT <span>↗</span></a
+									>
+								</div>
+								<div
+									class="pw-display__visual pw-restaurant"
+									aria-hidden="true"
+								>
+									<p>OPERATIONS / OVERVIEW</p>
+									<div class="pw-window">
+										<header><i></i><i></i><i></i><b></b></header>
+										<div class="pw-rms-ui">
+											<aside>
+												<strong>R.</strong><span></span><span></span
+												><span></span><span></span><span></span>
+											</aside>
+											<main>
+												<div class="pw-ui-title"></div>
+												<div class="pw-ui-stats"><i></i><i></i><i></i></div>
+												<div class="pw-ui-graph"><b></b></div>
+												<div class="pw-ui-table"><i></i><i></i><i></i></div>
+											</main>
+										</div>
+									</div>
+									<span class="pw-orbit"></span>
+								</div>
+							</div>
+							<strong class="pw-display__number">01</strong>
+						</article>
+					</div>
+					<p class="portfolio-work__footer">
+						SELECT A PROJECT <span>—</span> EACH ONE OPENS IN A NEW TAB
+					</p>
+				</div>
+                
+					<div class="about-statement work-statement reveal">
+						<div class="statement-mark">“</div>
 
-                <div class="professional-item">
+						<p>
+							The collection grows with every new thing worth building.
+						</p>
+					</div>
 
-                    <span>03</span>
-
-                    <strong>
-                        Continuous Learning
-                    </strong>
-
-                    <p>
-                        Exploring new technologies instead of staying
-                        limited to one stack.
-                    </p>
-
-                </div>
-
-
-                <div class="professional-item">
-
-                    <span>04</span>
-
-                    <strong>
-                        Attention to Detail
-                    </strong>
-
-                    <p>
-                        Caring about both how a system works and
-                        how it feels to use.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-     
-        <div class="skills-end skills-reveal">
-
-            <span>
-                THE STACK KEEPS GROWING.
-            </span>
-
-            <span>
-                THE GOAL — BUILD USEFUL THINGS.
-            </span>
-
-        </div>
-
-    </div>
-
-</section>
-
-			<section class="temporary-section" id="projects">
-				<p>PROJECTS — Coming next</p>
 			</section>
 
 			<section class="temporary-section" id="experience">
@@ -952,48 +940,32 @@
 				<p>CONTACT — Coming next</p>
 			</section>
 		</main>
-		<svg
-    width="0"
-    height="0"
-    style="position:absolute"
->
+		<svg width="0" height="0" style="position: absolute">
+			<defs>
+				<filter id="gooey">
+					<feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
 
-    <defs>
-
-        <filter id="gooey">
-
-            <feGaussianBlur
-                in="SourceGraphic"
-                stdDeviation="6"
-                result="blur"
-            />
-
-            <feColorMatrix
-                in="blur"
-                mode="matrix"
-                values="
+					<feColorMatrix
+						in="blur"
+						mode="matrix"
+						values="
                     1 0 0 0 0
                     0 1 0 0 0
                     0 0 1 0 0
                     0 0 0 20 -10
                 "
-                result="gooey"
-            />
+						result="gooey"
+					/>
 
-            <feBlend
-                in="SourceGraphic"
-                in2="gooey"
-            />
-
-        </filter>
-
-    </defs>
-
-</svg>
+					<feBlend in="SourceGraphic" in2="gooey" />
+				</filter>
+			</defs>
+		</svg>
 		<!-- JavaScript -->
 		<script src="js/navigation.js"></script>
 		<script src="js/animations.js"></script>
 		<script src="js/skills.js"></script>
+		<script src="js/work.js"></script>
 		<script src="js/main.js"></script>
 	</body>
 </html>
