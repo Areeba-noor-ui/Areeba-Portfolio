@@ -41,6 +41,7 @@
 		<link rel="stylesheet" href="css/work.css" />
 		<link rel="stylesheet" href="css/animations.css" />
 		<link rel="stylesheet" href="css/responsive.css" />
+		<link rel="stylesheet" href="css/certifications.css" />
 	</head>
 
 	<body>
@@ -66,7 +67,7 @@
 
 					<a href="#work" class="nav-link"> Work </a>
 
-					<a href="#certification" class="nav-link"> Certification </a>
+					<a href="#certifications" class="nav-link"> Certifications </a>
 
 					<a href="#contact" class="nav-link"> Contact </a>
 				</nav>
@@ -773,7 +774,9 @@
 				</div>
 			</section>
 
-			<section class="portfolio-work" id="work"
+			<section
+				class="portfolio-work"
+				id="work"
 				aria-labelledby="portfolio-work-title"
 			>
 				<div class="portfolio-work__shell">
@@ -908,9 +911,118 @@
 					<p>The collection grows with every new thing worth building.</p>
 				</div>
 			</section>
+			<!-- Replace the previous Certification section with this dark credential archive. -->
+			<section class="credential-vault" id="certifications"
+				aria-labelledby="credential-vault-title"
+			>
+				<div class="credential-vault__shell">
+					<header class="credential-vault__header reveal">
+						<p><span>04</span><i></i> Certificates</p>
+						<span>LEARNING / VERIFIED</span>
+					</header>
+					<div class="credential-vault__intro reveal">
+						<div>
+							<p>CONTINUOUS LEARNING</p>
+							<h2 id="credential-vault-title">
+								Proof of<em> progress & learning.</em>
+							</h2>
+						</div>
+					</div>
 
-			<section class="temporary-section" id="certification">
-				<p>certification — Coming next</p>
+					<div class="credential-vault__archive reveal">
+						<div class="credential-vault__preview">
+							<div class="credential-vault__preview-top">
+								<span class="cv-preview-index">01 / 04</span
+								><span class="cv-preview-issuer">DIGISKILLS PAKISTAN</span>
+							</div>
+							<div class="credential-vault__image-wrap">
+								<img
+									class="cv-preview-image"
+									src="certificates/Digiskill-AI.png"
+									alt="DigiSkills Artificial Intelligence Using Python certificate awarded to Areeba Noor"
+								/>
+								<div
+									class="credential-vault__image-shine"
+									aria-hidden="true"
+								></div>
+							</div>
+							<div class="credential-vault__preview-foot">
+								<span class="cv-preview-code">CERT. ID / 78YPX8NMK</span
+								><a
+									class="cv-preview-link"
+									href="https://digiskills.pk/verify"
+									target="_blank"
+									rel="noopener"
+									>VERIFY <b>↗</b></a
+								>
+							</div>
+						</div>
+
+						<div class="credential-vault__list"
+							role="tablist"
+							aria-label="Select a credential"
+						>
+							<button
+								class="cv-record is-active"
+								type="button"
+								role="tab"
+								aria-selected="true"
+								data-key="digiskills"
+							>
+								<b>01</b
+								><span
+									><small>ARTIFICIAL INTELLIGENCE</small>AI Using Python</span
+								><i>VIEW ↗</i>
+							</button>
+							<button
+								class="cv-record"
+								type="button"
+								role="tab"
+								aria-selected="false"
+								data-key="specialization"
+							>
+								<b>02</b
+								><span
+									><small>COURSERA SPECIALIZATION</small>AI Essentials</span
+								><i>VIEW ↗</i>
+							</button>
+							<button
+								class="cv-record"
+								type="button"
+								role="tab"
+								aria-selected="false"
+								data-key="course"
+							>
+								<b>03</b
+								><span><small>COURSERA COURSE</small>Networking</span
+								><i>VIEW ↗</i>
+							</button>
+							<button
+								class="cv-record"
+								type="button"
+								role="tab"
+								aria-selected="false"
+								data-key="decode"
+							>
+								<b>04</b><span><small>DECODE LABS</small>Frontend Development Internship</span
+								><i>VIEW ↗</i>
+							</button>
+							<a
+								class="credential-vault__open"
+								href="https://digiskills.pk/verify"
+								target="_blank"
+								rel="noopener"
+								>OPEN VERIFICATION PAGE <b>↗</b></a
+							>
+						</div>
+						<span class="credential-vault__stamp" aria-hidden="true"
+							>LEARN<br />BUILD<br />REPEAT</span
+						>
+					</div>
+					<p class="credential-vault__note">
+						SELECT A RECORD TO EXPLORE IT <span>✦</span>
+					</p>
+				</div>
 			</section>
 
 			<section class="temporary-section" id="contact">
@@ -943,6 +1055,7 @@
 		<script src="js/animations.js"></script>
 		<script src="js/skills.js"></script>
 		<script src="js/work.js"></script>
+		<script src="js/certifications.js"></script>
 		<script src="js/main.js"></script>
 	</body>
 </html>
