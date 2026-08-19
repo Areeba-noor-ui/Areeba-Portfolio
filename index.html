@@ -42,6 +42,7 @@
 		<link rel="stylesheet" href="css/animations.css" />
 		<link rel="stylesheet" href="css/responsive.css" />
 		<link rel="stylesheet" href="css/certifications.css" />
+		<link rel="stylesheet" href="css/contact.css" />
 	</head>
 
 	<body>
@@ -166,7 +167,7 @@
 				</div>
 
 				<!-- Scroll indicator -->
-				<a href="#about" class="scroll-indicator">
+				<a href="#skills" class="scroll-indicator">
 					<span>SCROLL TO EXPLORE</span>
 
 					<i class="bi bi-arrow-down"></i>
@@ -911,8 +912,10 @@
 					<p>The collection grows with every new thing worth building.</p>
 				</div>
 			</section>
-			<!-- Replace the previous Certification section with this dark credential archive. -->
-			<section class="credential-vault" id="certifications"
+
+			<section
+				class="credential-vault"
+				id="certifications"
 				aria-labelledby="credential-vault-title"
 			>
 				<div class="credential-vault__shell">
@@ -958,7 +961,8 @@
 							</div>
 						</div>
 
-						<div class="credential-vault__list"
+						<div
+							class="credential-vault__list"
 							role="tablist"
 							aria-label="Select a credential"
 						>
@@ -982,8 +986,7 @@
 								data-key="specialization"
 							>
 								<b>02</b
-								><span
-									><small>COURSERA SPECIALIZATION</small>AI Essentials</span
+								><span><small>COURSERA SPECIALIZATION</small>AI Essentials</span
 								><i>VIEW ↗</i>
 							</button>
 							<button
@@ -993,8 +996,7 @@
 								aria-selected="false"
 								data-key="course"
 							>
-								<b>03</b
-								><span><small>COURSERA COURSE</small>Networking</span
+								<b>03</b><span><small>COURSERA COURSE</small>Networking</span
 								><i>VIEW ↗</i>
 							</button>
 							<button
@@ -1004,7 +1006,10 @@
 								aria-selected="false"
 								data-key="decode"
 							>
-								<b>04</b><span><small>DECODE LABS</small>Frontend Development Internship</span
+								<b>04</b
+								><span
+									><small>DECODE LABS</small>Frontend Development
+									Internship</span
 								><i>VIEW ↗</i>
 							</button>
 							<a
@@ -1025,8 +1030,202 @@
 				</div>
 			</section>
 
-			<section class="temporary-section" id="contact">
-				<p>CONTACT — Coming next</p>
+			<section class="contact" id="contact">
+				<div class="contact-container">
+					<!-- HEADER -->
+
+					<div class="contact-header reveal">
+						<div class="contact-label">
+							<span class="contact-number">06</span>
+							<span class="contact-line"></span>
+							<span>CONTACT</span>
+						</div>
+
+						<p class="contact-header-note">LET'S START A CONVERSATION</p>
+					</div>
+
+					<!-- =================================================
+             CONTACT CONTENT
+        ================================================== -->
+
+					<div class="contact-content">
+						<!-- LEFT INFORMATION -->
+
+						<aside class="contact-info reveal">
+							<div>
+								<p class="contact-info-label">OPEN TO</p>
+
+								<h3>
+									Opportunities,<br />
+									ideas & collaboration.
+								</h3>
+
+								<p class="contact-info-description">
+									I'm open to internships, part-time work, freelance projects
+									and meaningful collaborations.
+								</p>
+							</div>
+
+							<div class="contact-details">
+								<a href="mailto:your@email.com" class="contact-detail">
+									<span class="contact-detail-icon">
+										<i class="fa-solid fa-envelope"></i>
+									</span>
+
+									<span>
+										<small>EMAIL</small>
+										<strong>areebanoor5687@gmail.com</strong>
+									</span>
+								</a>
+
+								<a
+									href="https://github.com/"
+									target="_blank"
+									class="contact-detail"
+								>
+									<span class="contact-detail-icon">
+										<i class="fa-brands fa-github"></i>
+									</span>
+
+									<span>
+										<small>GITHUB</small>
+										<strong>View my work</strong>
+									</span>
+								</a>
+
+								<a
+									href="https://www.linkedin.com/"
+									target="_blank"
+									class="contact-detail"
+								>
+									<span class="contact-detail-icon">
+										<i class="fa-brands fa-linkedin-in"></i>
+									</span>
+
+									<span>
+										<small>LINKEDIN</small>
+										<strong>Let's connect</strong>
+									</span>
+								</a>
+							</div>
+
+							<div class="contact-availability">
+								<span></span>
+
+								OPEN TO OPPORTUNITIES
+							</div>
+						</aside>
+
+						<!-- =================================================
+                 FORM
+            ================================================== -->
+
+						<div class="contact-form-box reveal">
+							<div class="contact-form-heading">
+								<div>
+									<span> SEND A MESSAGE </span>
+
+									<h3>Get in touch.</h3>
+								</div>
+
+								<span class="contact-form-index"> 01 </span>
+							</div>
+
+							<form id="contactForm" class="contact-form">
+								<div class="contact-form-row">
+									<!-- NAME -->
+
+									<div class="contact-field">
+										<label for="contactName"> YOUR NAME </label>
+
+										<input
+											type="text"
+											id="contactName"
+											name="name"
+											placeholder="Enter your name"
+											required
+										/>
+									</div>
+
+									<!-- EMAIL -->
+
+									<div class="contact-field">
+										<label for="contactEmail"> EMAIL ADDRESS </label>
+
+										<input
+											type="email"
+											id="contactEmail"
+											name="email"
+											placeholder="you@example.com"
+											required
+										/>
+									</div>
+								</div>
+
+								<!-- SUBJECT -->
+
+								<div class="contact-field">
+									<label for="contactSubject"> SUBJECT </label>
+
+									<input
+										type="text"
+										id="contactSubject"
+										name="subject"
+										placeholder="What would you like to discuss?"
+										required
+									/>
+								</div>
+
+								<!-- MESSAGE -->
+
+								<div class="contact-field">
+									<label for="contactMessage"> YOUR MESSAGE </label>
+
+									<textarea
+										id="contactMessage"
+										name="message"
+										placeholder="Tell me about your project, opportunity or idea..."
+										required
+									></textarea>
+								</div>
+
+								<!-- SUBMIT -->
+
+								<div class="contact-form-bottom">
+									<p>I'll get back to you as soon as possible.</p>
+
+									<button type="submit" id="contactSubmit">
+										<span> SEND MESSAGE </span>
+
+										<i class="fa-solid fa-arrow-right"></i>
+									</button>
+								</div>
+							</form>
+
+							<!-- SUCCESS -->
+
+							<div class="contact-success" id="contactSuccess">
+								<div class="contact-success-icon">
+									<i class="fa-solid fa-check"></i>
+								</div>
+
+								<span>MESSAGE SENT</span>
+
+								<h3>Thanks for reaching out.</h3>
+
+								<p>I'll get back to you soon.</p>
+							</div>
+						</div>
+					</div>
+
+					<!-- FOOTER -->
+
+					<div class="contact-footer reveal">
+						<span> BUILD · LEARN · COLLABORATE </span>
+
+						<span> © 2026 </span>
+					</div>
+				</div>
 			</section>
 		</main>
 		<svg width="0" height="0" style="position: absolute">
@@ -1057,5 +1256,7 @@
 		<script src="js/work.js"></script>
 		<script src="js/certifications.js"></script>
 		<script src="js/main.js"></script>
+		<script src="js/contact.js"></script>
+		
 	</body>
 </html>
