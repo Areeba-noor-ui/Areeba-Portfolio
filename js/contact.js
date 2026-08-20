@@ -1,170 +1,104 @@
-/* =====================================================
-   CONTACT FORM
-===================================================== */
+const contactForm =
+    document.getElementById("contactForm");
 
-const contactForm = document.getElementById("contactForm");
-const contactSubmit = document.getElementById("contactSubmit");
-const contactSuccess = document.getElementById("contactSuccess");
+const contactSubmit =
+    document.getElementById("contactSubmit");
+
+const contactSuccess =
+    document.getElementById("contactSuccess");
+
 
 if (contactForm) {
 
-    contactForm.addEventListener("submit", async (event) => {
+    contactForm.addEventListener(
+        "submit",
+        async function (event) {
 
-        event.preventDefault();
+            event.preventDefault();
 
-        /* ---------------------------------------------
-           ELEMENTS
-        --------------------------------------------- */
+            const formData =
+                new FormData(contactForm);
 
-        const name =
-            document.getElementById("contactName");
-
-        const email =
-            document.getElementById("contactEmail");
-
-        const subject =
-            document.getElementById("contactSubject");
-
-        const message =
-            document.getElementById("contactMessage");
+            const data = {
+                name: formData.get("name"),
+                email: formData.get("email"),
+                subject: formData.get("subject"),
+                message: formData.get("message")
+            };
 
 
-        /* ---------------------------------------------
-           BASIC VALIDATION
-        --------------------------------------------- */
+            // Loading state
 
-        if (
-            !name.value.trim() ||
-            !email.value.trim() ||
-            !subject.value.trim() ||
-            !message.value.trim()
-        ) {
+            contactSubmit.disabled = true;
 
-            return;
-
-        }
+            contactSubmit.querySelector("span")
+                .textContent = "SENDING...";
 
 
-        /* ---------------------------------------------
-           EMAIL VALIDATION
-        --------------------------------------------- */
+            try {
 
-        const emailPattern =
-            /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                const response =
+                    await fetch("/api/contact", {
 
-        if (!emailPattern.test(email.value.trim())) {
+                        method: "POST",
 
-            email.focus();
+                        headers: {
+                            "Content-Type":
+                                "application/json"
+                        },
 
-            return;
+                        body: JSON.stringify(data)
 
-        }
-
-
-        /* ---------------------------------------------
-           BUTTON LOADING STATE
-        --------------------------------------------- */
-
-        const originalButtonHTML =
-            contactSubmit.innerHTML;
-
-        contactSubmit.disabled = true;
-
-        contactSubmit.innerHTML = `
-            <span>SENDING...</span>
-            <i class="fa-solid fa-spinner fa-spin"></i>
-        `;
+                    });
 
 
-
-        const formData = {
-
-            name: name.value.trim(),
-
-            email: email.value.trim(),
-
-            subject: subject.value.trim(),
-
-            message: message.value.trim()
-
-        };
+                const result =
+                    await response.json();
 
 
-        try {
+                if (!response.ok) {
 
-
-            const response =
-                await fetch("/api/contact", {
-
-                    method: "POST",
-
-                    headers: {
-                        "Content-Type":
-                            "application/json"
-                    },
-
-                    body:
-                        JSON.stringify(formData)
-
-                });
-
-
-            const result =
-                await response.json();
-
-
-            if (response.ok && result.success) {
-
-                contactForm.reset();
-
-                contactSubmit.innerHTML = `
-                    <span>SENT</span>
-                    <i class="fa-solid fa-check"></i>
-                `;
-
-                if (contactSuccess) {
-
-                    contactSuccess.classList.add(
-                        "active"
+                    throw new Error(
+                        result.message ||
+                        "Something went wrong."
                     );
 
                 }
 
-                return;
+
+                // Success
+
+                contactForm.style.display =
+                    "none";
+
+                contactSuccess.classList.add(
+                    "is-visible"
+                );
+
+
+                contactForm.reset();
+
+
+            } catch (error) {
+
+                console.error(error);
+
+                alert(
+                    "Unable to send your message. Please try again."
+                );
+
+            } finally {
+
+                contactSubmit.disabled =
+                    false;
+
+                contactSubmit.querySelector("span")
+                    .textContent =
+                    "SEND MESSAGE";
 
             }
 
-
-            throw new Error(
-                result.message ||
-                "Something went wrong."
-            );
-
-
-        } catch (error) {
-
-            console.error(
-                "Contact form error:",
-                error
-            );
-
-            contactSubmit.innerHTML = `
-                <span>TRY AGAIN</span>
-                <i class="fa-solid fa-rotate-right"></i>
-            `;
-
-
-            setTimeout(() => {
-
-                contactSubmit.disabled = false;
-
-                contactSubmit.innerHTML =
-                    originalButtonHTML;
-
-            }, 2500);
-
         }
-
-    });
+    );
 
 }
