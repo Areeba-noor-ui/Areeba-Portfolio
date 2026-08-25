@@ -1,25 +1,52 @@
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export default async function handler(req, res) {
 
     if (req.method !== "POST") {
-
         return res.status(405).json({
             success: false,
             message: "Method not allowed."
         });
-
     }
+
     try {
+
+        /* =================================================
+           CHECK API KEY
+        ================================================= */
+
+        if (!process.env.RESEND_API_KEY) {
+
+            console.error(
+                "RESEND_API_KEY is not configured."
+            );
+
+            return res.status(500).json({
+                success: false,
+                message: "Email service is not configured."
+            });
+        }
+
+
+        const resend =
+            new Resend(process.env.RESEND_API_KEY);
+
+
+        /* =================================================
+           GET FORM DATA
+        ================================================= */
 
         const {
             name,
             email,
             subject,
             message
-        } = req.body;
+        } = req.body || {};
+
+
+        /* =================================================
+           VALIDATION
+        ================================================= */
 
         if (
             !name ||
@@ -35,24 +62,31 @@ export default async function handler(req, res) {
 
         }
 
+
+        /* =================================================
+           SEND EMAIL
+        ================================================= */
+
         const { data, error } =
             await resend.emails.send({
 
-                from: "Portfolio <onboarding@resend.dev>",
+                from:
+                    "Portfolio <onboarding@resend.dev>",
 
                 to: [
                     "areebanoor5687@gmail.com"
                 ],
 
+                replyTo: email,
+
                 subject:
                     `Portfolio Contact: ${subject}`,
-
-                replyTo: email,
 
                 html: `
                     <div style="
                         font-family: Arial, sans-serif;
                         line-height: 1.6;
+                        color: #222;
                     ">
 
                         <h2>
@@ -86,9 +120,17 @@ export default async function handler(req, res) {
                 `
             });
 
+
+        /* =================================================
+           RESEND ERROR
+        ================================================= */
+
         if (error) {
 
-            console.error(error);
+            console.error(
+                "Resend error:",
+                error
+            );
 
             return res.status(500).json({
                 success: false,
@@ -97,14 +139,28 @@ export default async function handler(req, res) {
 
         }
 
+
+        /* =================================================
+           SUCCESS
+        ================================================= */
+
+        console.log(
+            "Email sent successfully:",
+            data
+        );
+
         return res.status(200).json({
             success: true,
             message: "Message sent successfully."
         });
 
+
     } catch (error) {
 
-        console.error(error);
+        console.error(
+            "Contact API error:",
+            error
+        );
 
         return res.status(500).json({
             success: false,
@@ -112,4 +168,5 @@ export default async function handler(req, res) {
         });
 
     }
+
 }
