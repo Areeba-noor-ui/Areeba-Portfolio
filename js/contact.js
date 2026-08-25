@@ -51,19 +51,41 @@ if (contactForm) {
 
                     });
 
+const result = await fetch("/api/contact", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        name,
+        email,
+        subject,
+        message
+    })
+});
 
-                const result =
-                    await response.json();
+const contentType = result.headers.get("content-type") || "";
 
+let data;
 
-                if (!response.ok) {
+if (contentType.includes("application/json")) {
+    data = await result.json();
+} else {
+    const text = await result.text();
 
-                    throw new Error(
-                        result.message ||
-                        "Something went wrong."
-                    );
+    console.error("Server result:", text);
 
-                }
+    throw new Error(
+        `Server returned ${result.status}`
+    );
+}
+
+if (!result.ok || !data.success) {
+    throw new Error(
+        data.message || "Unable to send message."
+    );
+}
+             
 
 
                 // Success
