@@ -41,7 +41,7 @@ export default async function handler(req, res) {
                 from: "Portfolio <onboarding@resend.dev>",
 
                 to: [
-                    "areebanoor5687@gmail,com"
+                    "areebanoor5687@gmail.com"
                 ],
 
                 subject:
